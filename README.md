@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [DealSeek Deal API](#dealseek-deal-api) | `/v2/dealseek/deal` | 2 | Fetch one DealSeek deal as a flat object, with the current price and the date the offer stays valid when the page publishes it. |
-| [DealSeek Search API](#dealseek-search-api) | `/v2/dealseek/search` | 1 | List current DealSeek deals for a keyword or a listing URL, with the price printed on each card. |
+| [DealSeek Deal API](#dealseek-deal-api) | `/v2/dealseek/deal` | 200 | Fetch one DealSeek deal as a flat object, with the current price and the date the offer stays valid when the page publishes it. |
+| [DealSeek Search API](#dealseek-search-api) | `/v2/dealseek/search` | 100 | List current DealSeek deals for a keyword or a listing URL, with the price printed on each card. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one DealSeek deal as a flat object, with the current price and the date the offer stays valid when the page publishes it.
 
-`GET | POST https://api.piloterr.com/v2/dealseek/deal` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/dealseek/deal` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -167,7 +167,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List current DealSeek deals for a keyword or a listing URL, with the price printed on each card.
 
-`GET | POST https://api.piloterr.com/v2/dealseek/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/dealseek/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -344,7 +344,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/dealseek/deal` **2**, `/v2/dealseek/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/dealseek/deal` **200**, `/v2/dealseek/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the DealSeek API return?
 
